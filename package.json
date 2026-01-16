@@ -1,0 +1,76 @@
+{
+  "name": "express-rate-limit-redis-slim",
+  "version": "1.0.0",
+  "description": "A lightweight, high-performance Redis store for express-rate-limit with atomic Lua scripting",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "biome check src test",
+    "lint:fix": "biome check --write src test",
+    "format": "biome format --write src test",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "express",
+    "rate-limit",
+    "redis",
+    "middleware",
+    "rate-limiting",
+    "express-rate-limit",
+    "ioredis",
+    "upstash",
+    "distributed",
+    "atomic",
+    "lua"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "peerDependencies": {
+    "express-rate-limit": ">=6.0.0"
+  },
+  "peerDependenciesMeta": {
+    "ioredis": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^1.9.4",
+    "@types/node": "^22.10.5",
+    "express-rate-limit": "^7.5.0",
+    "ioredis": "^5.4.2",
+    "ioredis-mock": "^8.9.0",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.3",
+    "vitest": "^2.1.8"
+  }
+}
