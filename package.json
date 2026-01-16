@@ -1,6 +1,6 @@
 {
   "name": "express-rate-limit-redis-slim",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A lightweight, high-performance Redis store for express-rate-limit with atomic Lua scripting",
   "type": "module",
   "main": "./dist/index.cjs",

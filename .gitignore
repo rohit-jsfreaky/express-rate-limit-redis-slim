@@ -29,3 +29,6 @@ coverage/
 
 *.md
 !README.md
+
+# Example app (for testing)
+example-app/
