@@ -18,6 +18,14 @@
       }
     }
   },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rohit-jsfreaky/express-rate-limit-redis-slim"
+  },
+  "homepage": "https://github.com/rohit-jsfreaky/express-rate-limit-redis-slim#readme",
+  "bugs": {
+    "url": "https://github.com/rohit-jsfreaky/express-rate-limit-redis-slim/issues"
+  },
   "files": [
     "dist",
     "README.md",
@@ -44,14 +52,14 @@
     "upstash",
     "distributed",
     "atomic",
-    "lua"
+    "lua",
+    "api",
+    "security",
+    "ddos",
+    "throttle"
   ],
-  "author": "",
+  "author": "Rohit Kumar Kashyap <rohitkashyapmrt@gmail.com>",
   "license": "MIT",
-  "repository": {
-    "type": "git",
-    "url": ""
-  },
   "engines": {
     "node": ">=18.0.0"
   },
